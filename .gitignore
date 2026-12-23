@@ -1,0 +1,15 @@
+.gradle/
+.kotlin/
+.idea/
+*.iml
+build/
+local.properties
+
+# Signing material must never be committed
+keystore.properties
+*.jks
+*.keystore
+signing/
+
+*.apk
+*.aab

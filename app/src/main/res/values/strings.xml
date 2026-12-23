@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tatarchani o‘rganamiz</string>
+
+    <string name="tab_lessons">Darslar</string>
+    <string name="tab_quiz">Test</string>
+    <string name="tab_dictionary">Lug‘at</string>
+    <string name="tab_profile">Profil</string>
+
+    <string name="contents">MUNDARIJA</string>
+
+    <string name="back">Orqaga</string>
+    <string name="save_pdf">PDFni saqlash</string>
+    <string name="saved">Saqlandi</string>
+    <string name="save_failed">Saqlab bo‘lmadi</string>
+    <string name="page_of">%1$d / %2$d</string>
+    <string name="open_failed">Darsni ochib bo‘lmadi</string>
+
+    <string name="question_number">Savol #%1$d / %2$d</string>
+    <string name="next">Keyingi</string>
+    <string name="restart">Qaytadan</string>
+    <string name="result">Sizning natijangiz: %1$d / %2$d</string>
+    <string name="correct">to‘g‘ri javob</string>
+    <string name="wrong">noto‘g‘ri javob</string>
+
+    <string name="uz_to_tt">O‘zbekcha → Tatarcha</string>
+    <string name="tt_to_uz">Tatarcha → O‘zbekcha</string>
+    <string name="search_hint">So‘zni qidiring</string>
+    <string name="nothing_found">Hech narsa topilmadi</string>
+    <string name="uzbek_value">O‘zbekcha: %1$s</string>
+    <string name="tatar_value">Tatarcha: %1$s</string>
+    <string name="ok">OK</string>
+
+    <string name="author_name">Yuldosheva Saodat Azizovna</string>
+    <string name="program_title">ТАТАРЧА ӨЙРӘНӘБЕЗ\nTATARCHA O‘RGANAMIZ</string>
+    <string name="biography">Qozon Federal Universiteti Filologiya instituti professor-o‘qituvchilari f.f.d. prof. Fatxullova Kadriya Sungatovna, f.f.d. prof Yusupova Alfiya Shavkatovna hamda O‘zbekiston-Finlandiya pedagogika instituti dotsenti f.f.n. Yuldosheva Saodat Azizovnalar hammuallifligida tayyorlangan “Tatarcha o‘rganamiz” o‘quv qo‘llanmasi o‘zga tilli guruh talabalari hamda tatar tiliga qiziquvchilarning tatar tili grammatik, leksik va uslubiy jihatdan o‘rganish, tatar tilida og‘zaki va yozma ravishda nutqni ifodalash ko‘nikmalarini shakllantirish uchun mo‘ljallangan. Ushbu oʻquv qo‘llanma 13 bobni oʻz ichiga olib, tayyorgarlik kursi va kundalik hayot bilan bogʻliq muloqot mavzulari keltirilgan. Qo‘llanma o‘qituvchi rahbarligida tatar tilini o‘rganish uchun ham, mustaqil ravishda nutq ko‘nikmalarini yaxshilash uchun ham qo‘llanilishi mumkin. O‘quv qo‘llanma tatar tilini madaniyatlararo va shaxslararo muloqot vositasi sifatida o‘rganish maqsadida yaratilgan. Kitob oxirida grammatika bo‘yicha qo‘llanma va lug‘at mavjud. O‘quv qo‘llanmasidan tatar tilini maxsus kurslarda, yakshanba maktablarida yoki mustaqil ravishda o‘rganayotgan talabalarning keng doirasi ham foydalanishi mumkin.</string>
+    <string name="contact_telegram">Telegram orqali bog‘lanish</string>
+    <string name="contact_call">Qo‘ng‘iroq qilish</string>
+    <string name="telegram_url" translatable="false">https://t.me/Saodat_Azizovna</string>
+    <string name="phone_uri" translatable="false">tel:+998935046478</string>
+    <string name="no_app_for_action">Buni ochadigan ilova topilmadi</string>
+</resources>

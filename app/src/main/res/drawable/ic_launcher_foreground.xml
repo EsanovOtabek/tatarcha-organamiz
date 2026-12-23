@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Tulip, a traditional Tatar ornament -->
+    <path
+        android:fillColor="#E8505B"
+        android:pathData="M40,32 C39,44 44,53 54,55 C54,45 49,36 40,32 Z M68,32 C69,44 64,53 54,55 C54,45 59,36 68,32 Z" />
+    <path
+        android:fillColor="#FFC94A"
+        android:pathData="M54,24 C62,32 63,45 54,55 C45,45 46,32 54,24 Z" />
+    <path
+        android:pathData="M54,55 L54,65"
+        android:strokeColor="#7BE0A3"
+        android:strokeLineCap="round"
+        android:strokeWidth="3" />
+    <path
+        android:fillColor="#7BE0A3"
+        android:pathData="M54,64 C48,64 43,60 42,54 C49,54 54,58 54,64 Z M54,64 C60,64 65,60 66,54 C59,54 54,58 54,64 Z" />
+
+    <!-- Open book -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M53,66 C46,61 37,60 29,62 L29,77 C37,75 46,76 53,81 Z M55,66 C62,61 71,60 79,62 L79,77 C71,75 62,76 55,81 Z" />
+
+    <!-- Left page: Uzbek "O‘"; right page: Tatar "Ә" -->
+    <path
+        android:pathData="M40,66 A3.5,4.3 0 1 1 39.9,66 Z M46.5,65.5 L45.5,67.5 M64.3,68 A4.3,4.3 0 1 1 63.7,70.3 H72.3"
+        android:strokeColor="#0B4F6C"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.2" />
+</vector>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#11998E"/>
+      <stop offset="1" stop-color="#0B4F6C"/>
+    </linearGradient>
+  </defs>
+  <rect width="108" height="108" fill="url(#bg)"/>
+
+  <!-- Tulip, a traditional Tatar ornament -->
+  <path fill="#E8505B" d="M40,32 C39,44 44,53 54,55 C54,45 49,36 40,32 Z"/>
+  <path fill="#E8505B" d="M68,32 C69,44 64,53 54,55 C54,45 59,36 68,32 Z"/>
+  <path fill="#FFC94A" d="M54,24 C62,32 63,45 54,55 C45,45 46,32 54,24 Z"/>
+  <path fill="none" stroke="#7BE0A3" stroke-width="3" stroke-linecap="round" d="M54,55 L54,65"/>
+  <path fill="#7BE0A3" d="M54,64 C48,64 43,60 42,54 C49,54 54,58 54,64 Z"/>
+  <path fill="#7BE0A3" d="M54,64 C60,64 65,60 66,54 C59,54 54,58 54,64 Z"/>
+
+  <!-- Open book -->
+  <path fill="#FFFFFF" d="M53,66 C46,61 37,60 29,62 L29,77 C37,75 46,76 53,81 Z"/>
+  <path fill="#FFFFFF" d="M55,66 C62,61 71,60 79,62 L79,77 C71,75 62,76 55,81 Z"/>
+  <!-- Left page: Uzbek "O‘"; right page: Tatar "Ә" -->
+  <path fill="none" stroke="#0B4F6C" stroke-width="2.2" stroke-linecap="round"
+        d="M40,66 A3.5,4.3 0 1 1 39.9,66 Z M46.5,65.5 L45.5,67.5 M64.3,68 A4.3,4.3 0 1 1 63.7,70.3 H72.3"/>
+</svg>
